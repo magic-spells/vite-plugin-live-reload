@@ -1,0 +1,47 @@
+{
+	"name": "@magic-spells/vite-plugin-live-reload",
+	"version": "0.1.0",
+	"description": "Vite dev-server plugin that auto-reloads the browser when an externally-built dist directory changes, and serves CSS raw to bypass Vite's stale-cache transform — for libraries whose demo doubles as a static-deployed site.",
+	"author": "Cory Schulz @ Magic Spells",
+	"type": "module",
+	"main": "vite-plugin-live-reload.js",
+	"module": "vite-plugin-live-reload.js",
+	"exports": {
+		".": "./vite-plugin-live-reload.js"
+	},
+	"keywords": [
+		"vite",
+		"vite-plugin",
+		"live-reload",
+		"hot-reload",
+		"library",
+		"web-components",
+		"dev-server",
+		"watch",
+		"dist"
+	],
+	"license": "MIT",
+	"repository": {
+		"type": "git",
+		"url": "https://github.com/magic-spells/vite-plugin-live-reload.git"
+	},
+	"bugs": {
+		"url": "https://github.com/magic-spells/vite-plugin-live-reload/issues"
+	},
+	"homepage": "https://github.com/magic-spells/vite-plugin-live-reload",
+	"files": [
+		"vite-plugin-live-reload.js",
+		"LICENSE",
+		"README.md"
+	],
+	"peerDependencies": {
+		"vite": ">=5"
+	},
+	"engines": {
+		"node": ">=20.0.0"
+	},
+	"publishConfig": {
+		"access": "public",
+		"registry": "https://registry.npmjs.org/"
+	}
+}
